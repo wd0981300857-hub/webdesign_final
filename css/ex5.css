@@ -1,0 +1,342 @@
+@import url('https://fonts.googleapis.com/css2?family=Moirai+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@200..900&display=swap');
+
+:root{
+    --white:rgba(255, 255, 255, 1);
+    --white_alpha:rgba(255, 255, 255, 0.3);
+
+    --themecolor:#161A19;
+    --themecolor_dark:#343D38;
+    
+    --textcolor:#BAC1B8;
+    --textcolor_l:#78857C;
+    --textcolor_d:#78857C;
+    --textcolor_h:#BAC1B8;
+    --textshadow:#BAC1B8;
+
+    --swiper-theme-color:#78857C;
+}
+
+body{
+    padding: 0;
+    margin: 0;
+    font-size: 1.3rem;
+    color:#BAC1B8;
+    background: var(--themecolor);
+    font-family: "Montserrat", "Noto Sans TC", sans-serif;
+}
+
+::selection{
+    background: var(--textcolor_h);
+    color: var(--white);
+}
+
+a{
+    text-decoration: none;
+    color:#78857C;
+    display: inline-block;
+}
+
+a:hover{
+    color: var(--textcolor_h);
+}
+
+/*header*/
+header{
+    width: 100%;
+    height: auto;
+    display:flex;
+}
+
+/*logo*/
+.logo{
+    flex:1;
+    text-align: center;
+    
+}
+
+.logo img{
+    width: 100px;
+    height: auto;
+    padding:10px;
+    border-radius: 50%;
+}
+
+.logo img:hover {
+    animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: perspective(500px) rotateY(0deg);
+    }
+    to {
+        transform: perspective(500px) rotateY(360deg);
+    }
+}
+
+
+
+/*nav*/
+nav{
+    flex:0 0 100%;
+    text-align: center;
+
+    position: sticky;
+    top:0;
+    z-index: 1000000;
+
+    background: var(--themecolor_dark);
+    display: flex;
+    justify-content:center;
+}
+
+nav a{
+    flex:0 0 10%;
+    padding: 15px;
+    font-weight: bold;
+}
+
+/*swiper*/
+.swiper{
+    width: 100%;
+    height: 60vh;
+}
+
+.swiper-slide{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper-slide h1{
+    position: absolute;
+    top:18%;
+	left:50%;
+	transform: translate(-50%, -50%);
+
+    font-family: "Moirai One", system-ui;
+    font-size: 150px;
+    color:var(--white_alpha);
+    text-shadow: 0 4px 24px var(--textshadow);
+}
+
+.swiper-slide img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.swiper-slide video{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.swiper-pagination-bullet{
+    width: 20px;
+    height: 20px;
+}
+
+/*section*/
+section{
+    display:flex;
+    flex-direction: column;
+
+    width: 80%;
+    margin: auto;
+    margin-top: 30px;
+}
+
+section h1{
+    flex:1;
+    text-align: center;
+    font-family: "Moirai One", system-ui;
+}
+
+/*aside*/
+aside{
+    flex:1;
+    display:flex;
+    line-height: 3em;
+}
+
+aside .list{
+    flex:1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top: solid 5px var(--themecolor);
+    text-shadow: 0 4px 24px var(--textshadow);
+}
+
+.list:hover{
+    border-top: solid 5px #78857C;
+	cursor:pointer;
+}
+
+aside .ch_bg{
+	border-top: solid 5px #78857C;
+    text-shadow: 0 4px 24px var(--textshadow);
+}
+
+/*article*/
+article{
+	flex:1;
+    height: auto;
+    overflow: hidden;
+}
+
+/*content*/
+.content{
+    width:100%;
+    height:auto;
+    padding: 20px;
+    box-sizing: border-box;
+
+    display:flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/*card*/
+.card{
+	flex: 0 0 calc((100% - 10px *2)/3);
+	cursor:pointer;
+    overflow: hidden;
+    padding: 10px;
+    box-sizing: border-box;
+    transition: transform .4s ease, box-shadow .4s ease;
+}
+
+.card .imgbox{
+	width:100%;
+    aspect-ratio: 3/2;
+	overflow:hidden;
+}
+
+.card img{
+    display: block;
+	width:100%;
+    height:100%;
+    object-fit: cover;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 2px 2px 20px var(--textshadow);
+}
+
+.card h3{
+    line-height: 1em;
+}
+
+.card span{
+    font-size: clamp(0.5rem, 1rem, 2rem); 
+    line-height: 1em;
+}
+
+.totopbt{
+    position:fixed;
+    right:20px;
+    bottom: 20px;
+    z-index: 1000000;
+}
+
+.totopbt a{
+    display:block;
+	width:50px;
+	height:50px;
+    border-radius: 50%;
+    text-align: center;
+    line-height:50px;
+    background:#78857C;
+    color:var(--white);
+}
+
+.totopbt a:hover{
+    background:var(--themecolor_dark);
+    color:var(--white);
+}
+
+/*footer*/
+footer{
+    clear: both;
+    width: 100%;
+    padding: 50px 0px;
+    text-align: center;
+    color:var(--textcolor_l);
+}
+
+/*for tablets*/
+@media only screen and (max-width: 1200px) {
+}
+
+/*for mobile*/
+@media only screen and (max-width: 768px) {
+
+body{
+    font-size: 1.3rem;
+}
+
+/*logo*/
+.logo img{
+    width: 15%;
+}
+
+/*menu*/
+.menu{
+	position:absolute;
+	right:20px;
+	top:20px;
+	width:12%;
+	display:block;
+}
+
+.menu:hover{
+	cursor:pointer;
+}
+
+/*nav*/
+nav{
+    flex-direction: column;
+}
+
+nav a{
+    border-top:solid 1px var(--themecolor);
+}
+
+/*swiper*/
+.swiper{
+    height: 60vh;
+}
+
+.swiper-slide h1{
+    top:45%;
+    font-size: 40px;
+}
+
+/*article*/
+article{
+    height: auto;
+    flex: none;
+    overflow: hidden;
+}
+
+.content{
+    height: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+/*card*/
+.card{
+	flex: 0 0 calc((100% - 10px *1)/2);
+}
+
+}

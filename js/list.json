@@ -1,0 +1,73 @@
+[
+	{
+		"image":"images/ad5.png",
+		"title":"Flos",
+		"material":"//Bloom",
+		"size":"20 x 30 cm",
+		"year":"2023",
+		"type":"Attachment"
+	},
+
+	{
+		"image":"images/ad6.png",
+		"title":"Nexus",
+		"material":"//Entanglement",
+		"size":"20 x 30 cm",
+		"year":"2023",
+		"type":"Attachment"
+	},
+
+	{
+		"image":"images/ad7.png",
+		"title":"Ruina",
+		"material":"//Fragmentation",
+		"size":"20 x 30 cm",
+		"year":"2023",
+		"type":"Attachment"
+	},
+
+    {
+		"image":"images/9.png",
+		"title":"Desiderium",
+		"material":"//Within",
+		"size":"20 x 30 cm",
+		"year":"2022",
+		"type":"Fragilitas"
+	},
+
+    {
+		"image":"images/ad14.png",
+		"title":"Spes",
+		"material":"//Wishes",
+		"size":"20 x 30 cm",
+		"year":"2023",
+		"type":"Fragilitas"
+	},
+
+    {
+		"image":"images/action20.png",
+		"title":"Somnium",
+		"material":"//Weightless Mind",
+		"s":"20 x 30 cm",
+		"year":"2023",
+		"type":"Fragilitas"
+	},
+
+    {
+		"image":"images/action5.png",
+		"title":"Persona",
+		"material":"//Self",
+		"s":"20 x 30 cm",
+		"year":"2023",
+		"type":"Facade"
+	},
+    
+    {
+		"image":"images/action16.png",
+		"title":"Mori",
+		"material":"//Between Being and Nothingness",
+		"size":"20 x 30 cm",
+		"year":"2023",
+		"type":"Facade"
+	}
+]
