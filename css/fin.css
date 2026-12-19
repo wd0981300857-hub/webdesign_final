@@ -575,13 +575,25 @@ nav a{
     margin: 50px auto;
 }
 
-.story-img,
+
 .story-text{
     width: 100%;
 }
 
-.story-img img{
+/*.story-img img{
     aspect-ratio: 4/3;
+}*/
+
+
+aside .list{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top: solid 5px var(--themecolor);
+    text-shadow: 0 4px 24px var(--textshadow);
+    color: var(--textcolor);
+    font-size: 0.9rem;
 }
 
 
@@ -596,6 +608,16 @@ article{
     height: auto;
     display: flex;
     flex-direction: column;
+}
+
+/*footer*/
+footer{
+    clear: both;
+    width: 100%;
+    padding: 50px 0px;
+    text-align: center;
+    color:var(--textcolor);
+    font-size: 1rem;
 }
 
 /*card*/
