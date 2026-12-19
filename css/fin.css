@@ -8,7 +8,7 @@
     --white_alpha: rgba(255,255,255,0.3);
 
     --themecolor: #F0F4FC;
-    --themecolor_dark: #D5E3F5;
+    --themecolor_dark: #c7dbf6;
 
     --textcolor: #a88fcf;
     --textcolor_l: #777DAA;
@@ -102,7 +102,7 @@ nav a{
 /*swiper*/
 .swiper{
     width: 100%;
-    height: 60vh;
+    height: 80vh;
 }
 
 .swiper-slide{
@@ -113,7 +113,7 @@ nav a{
 
 .swiper-slide h1{
     position: absolute;
-    top:18%;
+    top:30%;
 	left:50%;
 	transform: translate(-50%, -50%);
 
