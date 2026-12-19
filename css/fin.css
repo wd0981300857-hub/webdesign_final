@@ -4,26 +4,26 @@
 @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@200..900&display=swap');
 
 :root{
-    --white:rgba(255, 255, 255, 1);
-    --white_alpha:rgba(255, 255, 255, 0.3);
+    --white: #FFFFFF;
+    --white_alpha: rgba(255,255,255,0.3);
 
-    --themecolor:#161A19;
-    --themecolor_dark:#343D38;
-    
-    --textcolor:#BAC1B8;
-    --textcolor_l:#78857C;
-    --textcolor_d:#78857C;
-    --textcolor_h:#BAC1B8;
-    --textshadow:#BAC1B8;
+    --themecolor: #F0F4FC;
+    --themecolor_dark: #D5E3F5;
 
-    --swiper-theme-color:#78857C;
+    --textcolor: #a88fcf;
+    --textcolor_l: #777DAA;
+    --textcolor_d: #202d68;
+    --textcolor_h: #454C99;
+    --textshadow: #B8B9DF;
+
+    --swiper-theme-color: #777DAA;
 }
 
 body{
     padding: 0;
     margin: 0;
     font-size: 1.3rem;
-    color:#BAC1B8;
+    color:#343C60;
     background: var(--themecolor);
     font-family: "Montserrat", "Noto Sans TC", sans-serif;
 }
@@ -35,7 +35,7 @@ body{
 
 a{
     text-decoration: none;
-    color:#78857C;
+    color:	#a88fcf;
     display: inline-block;
 }
 
@@ -157,6 +157,7 @@ section h1{
     flex:1;
     text-align: center;
     font-family: "Moirai One", system-ui;
+    color:var(--textcolor);
 }
 
 /*aside*/
@@ -173,15 +174,18 @@ aside .list{
     align-items: center;
     border-top: solid 5px var(--themecolor);
     text-shadow: 0 4px 24px var(--textshadow);
+    color:var(--textcolor);
 }
 
+
+
 .list:hover{
-    border-top: solid 5px #78857C;
+    border-top: solid 5px #a88fcf;
 	cursor:pointer;
 }
 
 aside .ch_bg{
-	border-top: solid 5px #78857C;
+	border-top: solid 5px #a88fcf;
     text-shadow: 0 4px 24px var(--textshadow);
 }
 
@@ -216,7 +220,7 @@ article{
 
 .card .imgbox{
 	width:100%;
-    aspect-ratio: 3/2;
+    aspect-ratio: 1/1;
 	overflow:hidden;
 }
 
@@ -255,7 +259,7 @@ article{
     border-radius: 50%;
     text-align: center;
     line-height:50px;
-    background:#78857C;
+    background:	#777DAA;
     color:var(--white);
 }
 
@@ -270,7 +274,7 @@ footer{
     width: 100%;
     padding: 50px 0px;
     text-align: center;
-    color:var(--textcolor_l);
+    color:var(--textcolor);
 }
 
 /*for tablets*/

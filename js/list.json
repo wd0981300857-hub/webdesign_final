@@ -1,73 +1,57 @@
 [
 	{
-		"image":"images/ad5.png",
-		"title":"Flos",
-		"material":"//Bloom",
-		"size":"20 x 30 cm",
-		"year":"2023",
-		"type":"Attachment"
+		"image": "button1218/loud_1.png",
+		"title": "Centerpiece",
+		"song": "LOUD",
+		"artist": "NMIXX",
+		"type": "Resonance"
 	},
 
 	{
-		"image":"images/ad6.png",
-		"title":"Nexus",
-		"material":"//Entanglement",
-		"size":"20 x 30 cm",
-		"year":"2023",
-		"type":"Attachment"
+		"image": "button1218/beat.png",
+		"title": "Loop",
+		"song": "BEAT BEAT",
+		"artist": "NMIXX",
+		"type":"Resonance"
 	},
 
 	{
-		"image":"images/ad7.png",
-		"title":"Ruina",
-		"material":"//Fragmentation",
-		"size":"20 x 30 cm",
-		"year":"2023",
-		"type":"Attachment"
+		"image": "button1218/seren_main.png",
+		"title": "꽃말",
+		"song": "Heavy Serenade",
+		"artist": "NMIXX",
+		"type":"Resonance"
 	},
 
     {
-		"image":"images/9.png",
-		"title":"Desiderium",
-		"material":"//Within",
-		"size":"20 x 30 cm",
-		"year":"2022",
-		"type":"Fragilitas"
+		"image": "button1218/birth_main.png",
+		"title": "Find you",
+		"song": "HBirthday Wish",
+		"artist": "NMIXX",
+		"type":"Reverie"
 	},
 
     {
-		"image":"images/ad14.png",
-		"title":"Spes",
-		"material":"//Wishes",
-		"size":"20 x 30 cm",
-		"year":"2023",
-		"type":"Fragilitas"
+		"image": "button1218/kam_main.png",
+		"title": "Eyes on me",
+		"song": "KNOW ABOUT ME",
+		"artist": "NMIXX",
+		"type":"Reverie"
 	},
 
     {
-		"image":"images/action20.png",
-		"title":"Somnium",
-		"material":"//Weightless Mind",
-		"s":"20 x 30 cm",
-		"year":"2023",
-		"type":"Fragilitas"
+		"image": "button1218/adore_main.png",
+		"title": "Back and forth",
+		"song": "Adore U",
+		"artist": "NMIXX",
+		"type":"Affection"
 	},
 
     {
-		"image":"images/action5.png",
-		"title":"Persona",
-		"material":"//Self",
-		"s":"20 x 30 cm",
-		"year":"2023",
-		"type":"Facade"
-	},
-    
-    {
-		"image":"images/action16.png",
-		"title":"Mori",
-		"material":"//Between Being and Nothingness",
-		"size":"20 x 30 cm",
-		"year":"2023",
-		"type":"Facade"
+		"image": "button1218/blue_main.png",
+		"title": "Hot and icy",
+		"song": "Blue Valentine",
+		"artist": "NMIXX",
+		"type":"Affection"
 	}
 ]
