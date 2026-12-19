@@ -292,6 +292,8 @@ article{
     line-height: 1em;
 }
 
+
+
 .card span{
     font-size: clamp(0.5rem, 1rem, 2rem); 
     line-height: 1em;
