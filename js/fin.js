@@ -3,7 +3,15 @@
 $(document).ready(function(){
 
 //load
-	$("nav").load("nav.html");
+	$("nav").load("nav.html", function(){
+
+    if(location.pathname.includes("gacha.html")){
+        $("nav a").attr("href", "index.html");
+    }else{
+        $("nav a").attr("href", "gacha.html");
+    }
+
+});
 	$("footer").load("footer.html");
 
 //menu
@@ -70,6 +78,7 @@ $(".list").eq(0).click();
 
 
 //swiper
+  if($(".mySwiper").length > 0){
 	var swiper = new Swiper('.mySwiper', {
         speed:3000,
 		spaceBetween: 0,
@@ -86,7 +95,67 @@ $(".list").eq(0).click();
           nextEl: '.swiper-button-next',
           prevEl: '.swiper-button-prev',
         },
+      
       });
+    }
+  //knob
+      var drawing = false;
+      $("#knob").click(function(){
+
+         
+        if(drawing) return;
+        drawing = true;
+
+        $("#capsule").hide().removeClass("drop");
+        $("#result").hide();
+
+        $(this).addClass("turn");
+
+        setTimeout(function(){
+
+            $("#knob").removeClass("turn");
+            $("#capsule").show().addClass("drop");
+
+            drawing = false;
+
+        }, 800);
+
+    });
+
+  //capsule
+  $("#capsule").click(function(){
+
+      $.getJSON("js/list.json", function(data){
+
+          var num = Math.floor(Math.random() * data.length);
+          var item = data[num];
+
+          $("#result-img").attr("src", item.image);
+          $("#result-title").text(item.title);
+          $("#result-type").text(item.song);
+
+          $("#capsule").hide();
+          $("#result").fadeIn(400);
+
+      });
+
+  });
+
+  //close result
+  $("#close-result, #again").click(function(){
+
+      $("#result").fadeOut(300);
+
+  })
+
+  $("#result").click(function(e){
+
+    if(e.target === this){
+        $("#result").fadeOut(300);
+    }
+
+  });
+
 
 });
 

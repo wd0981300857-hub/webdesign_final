@@ -277,6 +277,154 @@ footer{
     color:var(--textcolor);
 }
 
+/*gacha*/
+.gacha{
+    text-align: center;
+    width: 90%;
+    margin: auto;
+}
+
+.machine{
+    position: relative;
+    width: 100%;
+    max-width: 650px;
+    margin: auto;
+}
+.machine-body{
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+#knob{
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 2;
+
+    transform-origin: 50.3% 64.7%;
+    clip-path: circle(3.7% at 50.3% 64.7%);
+
+    cursor: pointer;
+}
+
+#knob.turn{
+    animation: turning 0.8s ease;
+}
+
+@keyframes turning{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+
+#capsule{
+    position: absolute;
+    width: 18%;
+    top: 75%;
+    left: 41%;
+    z-index: 3;
+
+    display: none;
+    cursor: pointer;
+}
+
+#capsule.drop{
+    animation: ballDrop 0.6s ease-out;
+}
+
+@keyframes ballDrop{
+    0%{
+        transform: translateY(-50px) rotate(-90deg);
+        opacity: 0;
+    }
+    60%{
+        transform: translateY(10px) rotate(20deg);
+        opacity: 1;
+    }
+    80%{
+        transform: translateY(-8px) rotate(-10deg);
+    }
+    100%{
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+}
+
+/*gacha result*/
+#result{
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(32,45,104,0.45);
+    backdrop-filter: blur(8px);
+    z-index: 2000000;
+    overflow: auto;
+}
+
+.result-card{
+    position: relative;
+    width: 80%;
+    max-width: 380px;
+    margin: 5vh auto;
+    padding: 25px;
+    box-sizing: border-box;
+
+    background: #F0F4FC;
+    border: 2px solid #FFFFFF;
+    border-radius: 20px;
+    box-shadow: 0 0 30px #B8B9DF;
+    text-align: center;
+}
+
+#result img{
+    display: block;
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    margin: auto;
+    border-radius: 10px;
+}
+
+#result-title{
+    color: var(--textcolor_d);
+    margin-bottom: 5px;
+}
+
+#result-type{
+    color: var(--textcolor);
+    margin-top: 5px;
+}
+
+#close-result{
+    position: absolute;
+    top: 5px;
+    right: 15px;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+#again{
+    background: var(--textcolor);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 30px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+#again:hover{
+    background: var(--textcolor_h);
+}
+
 /*for tablets*/
 @media only screen and (max-width: 1200px) {
 }
@@ -340,7 +488,24 @@ article{
 
 /*card*/
 .card{
-	flex: 0 0 calc((100% - 10px *1)/2);
+    flex: 0 0 calc((100% - 10px *1)/2);
+}
+
+/*gacha mobile*/
+.gacha{
+    width: 95%;
+}
+
+.gacha h1{
+    font-size: 1.8rem;
+}
+
+.machine{
+    max-width: 450px;
+}
+
+#result img{
+    max-width: 280px;
 }
 
 }
