@@ -132,10 +132,17 @@ $(".list").eq(0).click();
 
           $("#result-img").attr("src", item.image);
           $("#result-title").text(item.title);
-          $("#result-type").text(item.song);
+          $("#result-type").text("Inspired by " + item.song);
 
           $("#capsule").hide();
           $("#result").fadeIn(400);
+
+          var number = String(num + 1).padStart(2, "0");
+          var total = String(data.length).padStart(2, "0");
+
+          $("#result-number").text(
+              "COLLECTION " + number + " / " + total
+          );
 
       });
 
