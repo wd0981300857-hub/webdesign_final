@@ -47,7 +47,7 @@ function getcon(filename, type) {
     
       var html = '<!--card-->';
       html += '<div class="card">';
-      html += '<a href="#">';
+      html += '<a href="gacha.html">';
       html += '<div class="imgbox">';
       html += '<img src="'+en.image+'">';
       html += '</div>';
