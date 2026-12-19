@@ -119,7 +119,7 @@ nav a{
 
     font-family: "Moirai One", system-ui;
     font-size: 150px;
-    color:var(--textcolor);
+    color:#97beea;
     text-shadow: 0 4px 24px var(--textshadow);
 }
 
@@ -142,6 +142,58 @@ nav a{
     width: 20px;
     height: 20px;
 }
+
+/*brand story*/
+.brand-story{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8%;
+    width: 80%;
+    margin: 100px auto;
+}
+
+.story-img{
+    flex: 1;
+    min-width: 0;
+}
+
+.story-img img{
+    display: block;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.story-text{
+    flex: 1;
+    min-width: 0;
+}
+
+.story-text span{
+    font-size: 0.8rem;
+    letter-spacing: 3px;
+    color: var(--textcolor);
+}
+
+.story-text h2{
+    font-size: clamp(2rem, 4vw, 2.5rem);
+    color: var(--textcolor_d);
+    line-height: 1.2;
+}
+
+.story-text h3{
+    font-size: 1rem;
+    font-style: italic;
+    font-weight: normal;
+    color: var(--textcolor_l);
+}
+
+.story-text p{
+    font-size: 1rem;
+    line-height: 2;
+}
+
 
 /*section*/
 section{
@@ -282,6 +334,7 @@ footer{
     text-align: center;
     width: 90%;
     margin: auto;
+    color:var(--textcolor_d);
 }
 
 .machine{
@@ -508,6 +561,24 @@ nav a{
     top:45%;
     font-size: 40px;
 }
+
+/*brand story mobile*/
+.brand-story{
+    flex-direction: column;
+    width: 85%;
+    gap: 30px;
+    margin: 50px auto;
+}
+
+.story-img,
+.story-text{
+    width: 100%;
+}
+
+.story-img img{
+    aspect-ratio: 4/3;
+}
+
 
 /*article*/
 article{
