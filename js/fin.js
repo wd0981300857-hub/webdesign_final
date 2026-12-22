@@ -99,12 +99,14 @@ $(".list").eq(0).click();
       });
     }
   //knob
-      var drawing = false;
-      $("#knob").click(function(){
+    var drawing = false;
 
-         
+    $("#knob").click(function(){
+
         if(drawing) return;
         drawing = true;
+
+        $("#gacha-hint").text("A melody is on its way...");
 
         $("#capsule").hide().removeClass("drop");
         $("#result").hide();
@@ -116,10 +118,11 @@ $(".list").eq(0).click();
             $("#knob").removeClass("turn");
             $("#capsule").show().addClass("drop");
 
+            $("#gacha-hint").text("Tap the capsule to reveal your melody!");
+
             drawing = false;
 
         }, 800);
-
     });
 
   //capsule
@@ -141,6 +144,7 @@ $(".list").eq(0).click();
 
           $("#capsule").hide();
           $("#result").fadeIn(400);
+          $("#gacha-hint").text("Ready for another surprise?");
 
           var number = String(num + 1).padStart(2, "0");
           var total = String(data.length).padStart(2, "0");
