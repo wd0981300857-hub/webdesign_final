@@ -134,6 +134,11 @@ $(".list").eq(0).click();
           $("#result-title").text(item.title);
           $("#result-type").text("Inspired by " + item.song);
 
+          $("#result-music").attr("src", item.music);
+          $("#music-player").hide();
+          $("#music-toggle").text("♫ Listen to the Melody");
+
+
           $("#capsule").hide();
           $("#result").fadeIn(400);
 
@@ -148,20 +153,28 @@ $(".list").eq(0).click();
 
   });
 
+
+  //music player
+    $("#music-toggle").click(function(){
+        $("#music-player").slideToggle(300);
+    });
+
+ 
   //close result
-  $("#close-result, #again").click(function(){
-
-      $("#result").fadeOut(300);
-
-  })
-
-  $("#result").click(function(e){
-
-    if(e.target === this){
+    $("#close-result, #again").click(function(){
         $("#result").fadeOut(300);
-    }
+        $("#result-music").removeAttr("src");
+        $("#music-player").hide();
+    });
 
-  });
+    $("#result").click(function(e){
+        if(e.target === this){
+            $("#result").fadeOut(300);
+            $("#result-music").removeAttr("src");
+            $("#music-player").hide();
+        }
+    });
+
 
 
 });

@@ -1,18 +1,20 @@
 [
 	{
-		"image": "button1218/loud_1.png",
-		"title": "Centerpiece",
-		"song": "LOUD",
-		"artist": "NMIXX",
-		"type": "Resonance"
-	},
-
-	{
 		"image": "button1218/beat.png",
 		"title": "Loop",
 		"song": "BEAT BEAT",
 		"artist": "NMIXX",
+		"music":"https://open.spotify.com/embed/track/3P8l7sbL5dxKlS4gcJ1qJI?utm_source=generator&si=e0e6a8f20c5d4b28",
 		"type":"Resonance"
+	},
+	
+	{
+		"image": "button1218/loud_1.png",
+		"title": "Centerpiece",
+		"song": "LOUD",
+		"artist": "NMIXX",
+		"music":"https://open.spotify.com/embed/track/5rGrtds032AS35wDDyTNN4?utm_source=generator&theme=0&si=7ca4ba0050f34d43",
+		"type": "Resonance"
 	},
 
 	{
@@ -20,6 +22,7 @@
 		"title": "꽃말",
 		"song": "Heavy Serenade",
 		"artist": "NMIXX",
+		"music":"https://open.spotify.com/embed/track/1404zSB6dqMIiStHLI7gg4?utm_source=generator&si=994fc8e0aa074e09",
 		"type":"Resonance"
 	},
 
@@ -28,6 +31,7 @@
 		"title": "Find you",
 		"song": "Birthday Wish",
 		"artist": "NMIXX",
+		"music":"https://open.spotify.com/embed/track/6cnhP7JmTV1CHJJEonNC4b?utm_source=generator&si=7e93f863e8bb41ca",
 		"type":"Reverie"
 	},
 
@@ -36,6 +40,7 @@
 		"title": "Eyes on me",
 		"song": "KNOW ABOUT ME",
 		"artist": "NMIXX",
+		"music":"https://open.spotify.com/embed/track/5yfhzEct1ulyU6g5oVRraj?utm_source=generator&theme=0&si=0838c7a3e1de48c0",
 		"type":"Reverie"
 	},
 
@@ -44,6 +49,7 @@
 		"title": "Here we go again",
 		"song": "Adore U",
 		"artist": "NMIXX",
+		"music":"https://open.spotify.com/embed/track/0mPYjKXaHYMPhtq0hCIkgn?utm_source=generator&si=47b1f7380cff4f12",
 		"type":"Affection"
 	},
 
@@ -52,6 +58,7 @@
 		"title": "Rewind",
 		"song": "Blue Valentine",
 		"artist": "NMIXX",
+		"music":"https://open.spotify.com/embed/track/4i0HNuFEH6P6K4UnsY5uUh?utm_source=generator&theme=0&si=442cae87f6fa47cd",
 		"type":"Affection"
 	}
 ]

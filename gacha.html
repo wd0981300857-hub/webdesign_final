@@ -34,36 +34,117 @@
 <nav></nav>
 
 <section class="gacha">
-    <!--<h1>Discover Your Melody</h1>-->
 
-    <div class="machine">
-        <img class="machine-body" src="button1218/gacha2.png">
-        <img id="knob" src="button1218/gacha3.png">
-        <img id="capsule" src="button1218/gachaball.png">
+   
+
+    <div class="gacha-layout">
+
+        <!-- 左側：活動介紹 -->
+        <div class="gacha-intro">
+            <span>BUTTONE</span>
+
+            <h2>Mystery Collection</h2>
+
+            <p>Every capsule holds a melody,
+                transformed into a little treasure.</p>
+
+            <hr>
+
+            <h2>07</h2>
+            <p>ORIGINAL DESIGNS</p>
+
+        </div>
+
+        <!-- 中央：原本的轉蛋機 -->
+        <div class="gacha-center">
+
+            <div class="machine">
+                <img class="machine-body" src="button1218/gacha2.png">
+                <img id="knob" src="button1218/gacha3.png">
+                <img id="capsule" src="button1218/gachaball.png">
+            </div>
+
+            <p>Turn the knob to discover your melody.</p>
+
+        </div>
+
+        <!-- 右側：使用說明 -->
+        <div class="gacha-guide">
+
+            <h2>How to Play</h2>
+
+            <div class="guide-step">
+                <span>01</span>
+                <h3>Turn</h3>
+                <p>Click the knob to start.</p>
+            </div>
+
+            <div class="guide-step">
+                <span>02</span>
+                <h3>Catch</h3>
+                <p>Wait for your capsule.</p>
+            </div>
+
+            <div class="guide-step">
+                <span>03</span>
+                <h3>Reveal</h3>
+                <p>Tap the capsule to reveal your melody.</p>
+            </div>
+
+        </div>
+
     </div>
 
-    <p>Turn the knob to discover your melody.</p>
+    <!-- 下方標語 -->
+    <div class="gacha-bottom">
+        EVERY CAPSULE IS A LITTLE SURPRISE.
+    </div>
 
     <div id="result">
+
     <div class="result-card">
-            <span id="close-result">×</span>
 
-            <p class="result-label">YOU GOT!</p>
+        <span id="close-result">×</span>
 
-            <p id="result-number"></p>
+        <p class="result-label">YOU GOT!</p>
 
-            <img id="result-img" src="" alt="">
+        <p id="result-number"></p>
 
-            <h2 id="result-title"></h2>
+        <img id="result-img" alt="Your collection">
 
-            <p id="result-type"></p>
+        <h2 id="result-title"></h2>
 
-            <button id="again">DRAW AGAIN</button>
-        </div>
+        <p id="result-type"></p>
+        
+        <div class="music-box">
+
+    <button id="music-toggle">
+        ♫ Listen to the Melody
+    </button>
+
+    <div id="music-player">
+        <iframe
+            id="result-music"
+            title="Spotify player"
+            width="100%"
+            height="152"
+            frameborder="0"
+            allow="autoplay; encrypted-media">
+        </iframe>
     </div>
+
+</div>
+
+        <button id="again">DRAW AGAIN</button>
+
+    </div>
+
 </div>
 
 </section>
+
+
+   
 
 
 
