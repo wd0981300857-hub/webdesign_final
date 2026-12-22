@@ -161,10 +161,21 @@ $(".list").eq(0).click();
 
  
   //close result
-    $("#close-result, #again").click(function(){
+    //關閉卡片
+    $("#close-result").click(function(){
         $("#result").fadeOut(300);
         $("#result-music").removeAttr("src");
         $("#music-player").hide();
+    });
+
+    //再次抽取
+    $("#again").click(function(){
+        $("#result-music").removeAttr("src");
+        $("#music-player").hide();
+
+        $("#result").fadeOut(300, function(){
+            $("#knob").trigger("click");
+        });
     });
 
     $("#result").click(function(e){
