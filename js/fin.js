@@ -25,8 +25,6 @@ $(document).ready(function(){
 		if(a_w >= 768) $("nav").show(); else $("nav").hide();
 	});
 
-
-
 //click event
 	$(".list").click(function(){
     $(this).addClass("ch_bg").siblings().removeClass("ch_bg");
@@ -37,40 +35,40 @@ $(document).ready(function(){
 
 
 //JSON
-function getcon(filename, type) {
-	
-	$.getJSON(filename, function(data){
-
-		$(".content").empty();
-
-    $.each(data, function(index, en){
+  function getcon(filename, type) {
     
-      var html = '<!--card-->';
-      html += '<div class="card">';
-      html += '<a href="gacha.html">';
-      html += '<div class="imgbox">';
-      html += '<img src="'+en.image+'">';
-      html += '</div>';
-      html += '<h3>'+en.title+'</h3>';
-      html += '<span>'+en.song+'</span><br>';
-      //html += '<span>'+en.size+'</span><br>';
-      html += '<span>'+en.artist+'</span><br>';
-      html += '</a>';
-      html += '</div>'
+    $.getJSON(filename, function(data){
+
+      $(".content").empty();
+
+      $.each(data, function(index, en){
+      
+        var html = '<!--card-->';
+        html += '<div class="card">';
+        html += '<a href="gacha.html">';
+        html += '<div class="imgbox">';
+        html += '<img src="'+en.image+'">';
+        html += '</div>';
+        html += '<h3>'+en.title+'</h3>';
+        html += '<span>'+en.song+'</span><br>';
+        //html += '<span>'+en.size+'</span><br>';
+        html += '<span>'+en.artist+'</span><br>';
+        html += '</a>';
+        html += '</div>'
 
 
-      if(en.type == type){
-		    $(".content").append(html);
-		  }
+        if(en.type == type){
+          $(".content").append(html);
+        }
 
 
 
+      });
+
+      
     });
-
-		
-	});
-	return false;
-}
+    return false;
+  }
 
 //first but
 $(".list").eq(0).addClass("ch_bg");
